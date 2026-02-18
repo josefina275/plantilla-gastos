@@ -1,0 +1,6 @@
+Fecha,Descripcion,Tipo,Categoria 50-30-20,Metodo de pago,Monto,Mes
+2026-01-02,Nomina,Ingreso,Ingreso,Transferencia,2500,=DATE(YEAR(A2);MONTH(A2);1)
+2026-01-03,Renta,Gasto,Necesidades,Transferencia,900,=DATE(YEAR(A3);MONTH(A3);1)
+2026-01-04,Supermercado,Gasto,Necesidades,Tarjeta,180,=DATE(YEAR(A4);MONTH(A4);1)
+2026-01-07,Restaurante,Gasto,Deseos,Tarjeta,45,=DATE(YEAR(A5);MONTH(A5);1)
+2026-01-10,Fondo de emergencia,Gasto,Ahorro/Deuda,Transferencia,300,=DATE(YEAR(A6);MONTH(A6);1)

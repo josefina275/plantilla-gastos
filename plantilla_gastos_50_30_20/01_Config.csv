@@ -1,0 +1,18 @@
+Parametro,Valor,Notas
+Porcentaje Necesidades,0.50,Regla 50-30-20
+Porcentaje Deseos,0.30,Regla 50-30-20
+Porcentaje Ahorro/Deuda,0.20,Regla 50-30-20
+,,
+Categoria,Grupo 50-30-20,Ejemplo
+Renta/Hipoteca,Necesidades,Vivienda
+Supermercado,Necesidades,Alimentos
+Servicios (luz/agua/internet),Necesidades,Servicios basicos
+Transporte,Necesidades,"Gasolina, metro, bus"
+Salud,Necesidades,"Medicinas, seguro"
+Restaurantes,Deseos,Ocio/comida fuera
+Streaming,Deseos,Suscripciones
+Viajes,Deseos,Vacaciones
+Compras personales,Deseos,"Ropa, gadgets"
+Fondo de emergencia,Ahorro/Deuda,Ahorro de corto plazo
+Inversion,Ahorro/Deuda,"ETF, retiro"
+Pago de deuda,Ahorro/Deuda,"Tarjeta, prestamo"
